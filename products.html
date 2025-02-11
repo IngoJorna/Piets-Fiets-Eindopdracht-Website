@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Piet Fiets | Producten</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="mobile-header">
+                <label for="mobile-hamburger-toggle" class="hamburger">
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                </label>
+                <a href="index.html" class="mobile-brand">Piet Fiets</a>
+                <a href="winkelwagen.html" class="mobile-cart">Winkelwagen</a>
+            </div>
+            
+            <input type="checkbox" id="mobile-hamburger-toggle" class="mobile-hamburger-toggle">
+            
+            <ul class="desktop-nav">
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="products.html">Producten</a></li>
+                <li><a href="index.html">Piet Fiets</a></li>
+                <li><a href="winkelwagen.html">Winkelwagen</a></li>
+                <li><a href="account.html">Account</a></li>
+            </ul>
+            <ul class="mobile-nav">
+                <li><a href="products.html">Producten</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="account.html">Account</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="products-container">
+        <div class="mobile-filter">
+            <label for="filter-toggle" class="filter-btn">Filter</label>
+        </div>
+        
+        <input type="checkbox" id="filter-toggle">
+        
+        <aside class="filter-sidebar">
+            <div class="filter-section">
+                <h3>Prijsbereik</h3>
+                <div class="price-inputs">
+                    <input type="number" placeholder="Min" class="price-input">
+                    <span>tot</span>
+                    <input type="number" placeholder="Max" class="price-input">
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <h3>Sorteer op prijs</h3>
+                <select class="price-sort">
+                    <option>Laag naar hoog</option>
+                    <option>Hoog naar laag</option>
+                </select>
+            </div>
+
+            <div class="filter-section">
+                <h3>Kleur</h3>
+                <div class="color-options">
+                    <div class="color-ball wit" data-color="wit"></div>
+                    <div class="color-ball zwart" data-color="zwart"></div>
+                    <div class="color-ball grijs" data-color="grijs"></div>
+                    <div class="color-ball beige" data-color="beige"></div>
+                    <div class="color-ball rood" data-color="rood"></div>
+                    <div class="color-ball groen" data-color="groen"></div>
+                    <div class="color-ball blauw" data-color="blauw"></div>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <h3>Product Type</h3>
+                <div class="checkbox-group">
+                    <label><input type="checkbox"> Band</label>
+                    <label><input type="checkbox"> Slot</label>
+                    <label><input type="checkbox"> Kleding</label>
+                    <label><input type="checkbox"> Onderdeel</label>
+                    <label><input type="checkbox"> Fiets</label>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <h3>Type Fiets</h3>
+                <div class="checkbox-group">
+                    <label><input type="checkbox"> Stadsfiets</label>
+                    <label><input type="checkbox"> Elektrisch Fiets</label>
+                    <label><input type="checkbox"> Mountainbike</label>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <h3>Frame Type</h3>
+                <div class="checkbox-group">
+                    <label><input type="checkbox"> Damesfiets</label>
+                    <label><input type="checkbox"> Herenfiets</label>
+                    <label><input type="checkbox"> Universeel</label>
+                    <label><input type="checkbox"> Meisjesfiets</label>
+                    <label><input type="checkbox"> Jongensfiets</label>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <h3>Materiaal Type</h3>
+                <div class="checkbox-group">
+                    <label><input type="checkbox"> Aluminium</label>
+                    <label><input type="checkbox"> Staal</label>
+                    <label><input type="checkbox"> Metaal</label>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <h3>Aantal versnellingen</h3>
+                <div class="checkbox-group">
+                    <label><input type="checkbox"> 0</label>
+                    <label><input type="checkbox"> 1 tot 5</label>
+                    <label><input type="checkbox"> 6 tot 10</label>
+                    <label><input type="checkbox"> meer dan 10</label>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <h3>Fiets Merk</h3>
+                <div class="checkbox-group">
+                    <label><input type="checkbox"> Cortina</label>
+                    <label><input type="checkbox"> Gazelle</label>
+                    <label><input type="checkbox"> Popal</label>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <h3>Type Rem</h3>
+                <div class="checkbox-group">
+                    <label><input type="checkbox"> Hydraulische schijfrem</label>
+                    <label><input type="checkbox"> V-brake</label>
+                    <label><input type="checkbox"> Mechanische schijfrem</label>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <h3>Type Aandrijving</h3>
+                <div class="checkbox-group">
+                    <label><input type="checkbox"> Ketting</label>
+                    <label><input type="checkbox"> Riem</label>
+                    <label><input type="checkbox"> Cardan</label>
+                    <label><input type="checkbox"> Geen aandrijving</label>
+                    <label><input type="checkbox"> Inclusief bagagedrager</label>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <h3>Extra Opties</h3>
+                <div class="checkbox-group">
+                    <label><input type="checkbox"> Verstelbaar</label>
+                    <label><input type="checkbox"> Isolerend</label>
+                    <label><input type="checkbox"> Afneembaar</label>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <h3>Korting</h3>
+                <div class="checkbox-group">
+                    <label><input type="checkbox"> Vanaf 70%</label>
+                    <label><input type="checkbox"> Vanaf 50%</label>
+                    <label><input type="checkbox"> Vanaf 30%</label>
+                    <label><input type="checkbox"> Vanaf 10%</label>
+                </div>
+            </div>
+        </aside>
+
+        <main class="products-main">
+            <section class="product-category" id="elektrischefietsen">
+                <div class="category-header">
+                    <h2>Elektrische Fietsen</h2>
+                </div>
+                <div class="product-row">
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                </div>
+            </section>
+            <section class="product-category" id="stadsfietsen">
+                <div class="category-header">
+                    <h2>Stadsfietsen</h2>
+                </div>
+                <div class="product-row">
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                </div>
+            </section>
+            <section class="product-category" id="bakfietsen">
+                <div class="category-header">
+                    <h2>Bakfietsen</h2>
+                </div>
+                <div class="product-row">
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                </div>
+            </section>
+            <section class="product-category" id="Lorum Ipsumen">
+                <div class="category-header">
+                    <h2>Lorum Ipsumen</h2>
+                </div>
+                <div class="product-row">
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                </div>
+            </section>
+            <section class="product-category" id="moederfietsen">
+                <div class="category-header">
+                    <h2>Moederfietsen</h2>
+                </div>
+                <div class="product-row">
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                </div>
+            </section>
+            <section class="product-category" id="racefietsen">
+                <div class="category-header">
+                    <h2>Race Fietsen</h2>
+                </div>
+                <div class="product-row">
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                    <a href="details.html" class="product-card">
+                        <div class="product-image"><img src="img/235-200x180.jpg" alt="Lorum Ipsum"></div>
+                        <div class="product-info">
+                            <p>Lorum Ipsum</p>
+                        </div>
+                    </a>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-contact">
+                <h3>Contact</h3>
+                <ul>
+                    <li>Tel: 031-1234567</li>
+                    <li>Email: pietsfietsinfo@gmail.com</li>
+                    <li>Adres: Fietsstraat 123</li>
+                    <li>1234 AB Amsterdam</li>
+                </ul>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; Piet Fiets</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+
+</html>

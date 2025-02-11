@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Piet Fiets | Productdetail</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="mobile-header">
+                <label for="mobile-hamburger-toggle" class="hamburger">
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                </label>
+                <a href="index.html" class="mobile-brand">Piet Fiets</a>
+                <a href="winkelwagen.html" class="mobile-cart">Winkelwagen</a>
+            </div>
+            
+            <input type="checkbox" id="mobile-hamburger-toggle" class="mobile-hamburger-toggle">
+            
+            <ul class="desktop-nav">
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="products.html">Producten</a></li>
+                <li><h1><a href="index.html">Piet Fiets</a></h1></li>
+                <li><a href="winkelwagen.html">Winkelwagen</a></li>
+                <li><a href="account.html">Account</a></li>
+            </ul>
+            <ul class="mobile-nav">
+                <li><a href="products.html">Producten</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="account.html">Account</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="product-detail">
+            <div class="product-image-container">
+                <img src="img/253-500x500.jpg" alt="Product Image" class="product-detail-image">
+            </div>
+            <div class="product-info-container">
+                <h1 class="product-title">Item Naam</h1>
+                <p class="product-price">$1.102,24</p>
+                
+                <div class="product-tags">
+                    <span class="tag voorraad">Voorraad</span>
+                    <span class="tag korting">65%</span>
+                    <span class="tag delivery">10 > 10%</span>
+                </div>
+
+                <div class="product-options">
+                    <div class="option-group">
+                        <p class="option-label">Kleur:</p>
+                        <div class="color-options">
+                            <button class="color-btn wit">Wit</button>
+                            <button class="color-btn zwart">Zwart</button>
+                            <button class="color-btn grijs">Grijs</button>
+                            <button class="color-btn beige">Beige</button>
+                            <button class="color-btn rood">Rood</button>
+                        </div>
+                    </div>
+
+                    <div class="option-group">
+                        <p class="option-label">Maat:</p>
+                        <select class="size-select">
+                            <option>170 - 180 Maat 58</option>
+                        </select>
+                    </div>
+
+                    <div class="quantity-selector">
+                        <input type="number" value="1" min="1" class="quantity-input">
+                    </div>
+
+                    <button class="bestellen-btn">Bestellen</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-contact">
+                <h3>Contact</h3>
+                <ul>
+                    <li>Tel: 031-1234567</li>
+                    <li>Email: pietsfietsinfo@gmail.com</li>
+                    <li>Adres: Fietsstraat 123</li>
+                    <li>1234 AB Amsterdam</li>
+                </ul>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; Piet Fiets</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
